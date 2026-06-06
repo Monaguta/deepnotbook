@@ -1,0 +1,24 @@
+{
+  "name": "deepnotbook",
+  "description": "深度理解文档/视频/音频内容，用NotebookLM生成中英对照全文、框架、重点、思维图和行动建议。当用户说'帮我理解这个文件'/'notebook分析'/'中英对照'/'这个视频讲了什么'/'这份文档重点是什么'时触发。支持PDF、视频、音频、文本等多种格式。",
+  "trigger": [
+    "帮我理解这个",
+    "notebook分析",
+    "中英对照",
+    "这个视频讲了什么",
+    "这份文档重点",
+    "deepnotbook",
+    "notebook",
+    "全文转录",
+    "内容分析",
+    "文档理解",
+    "视频分析",
+    "思维导图"
+  ],
+  "parameters": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  }
+}
