@@ -107,7 +107,12 @@ Make recommendations concrete and small, focused on "just start with one small s
 - **人话解释**：用用户熟悉的场景类比
 - **相关资源**：延伸阅读/推荐
 
-### 步骤6：整合输出
+### 步骤6：整合输出并保存
+
+**保存文件时设置正确权限**：
+1. 使用 Write 工具保存到 `01 读书档案/输出内容/deepnotbook_[文件名].md`
+2. **保存后立即设置权限**：运行 `chmod 644 "01 读书档案/输出内容/deepnotbook_"*.md`
+3. 这防止 macOS `com.apple.macl` 安全属性阻止访问
 
 **按照输出格式规范，整合所有内容**：
 - 确保包含所有必需章节
@@ -219,6 +224,7 @@ mindmap
 ### 文件无法访问
 - 如果本地文件不存在：提示用户检查路径
 - 如果URL无法访问：建议用户下载后作为本地文件处理
+- **如果输出文件无法打开**：运行 `xattr -cr ~/Desktop/deepnotbook_*.md` 移除 macOS 隔离属性
 
 ### NotebookLM处理失败
 - 如果添加源失败：降级到web reader MCP工具读取内容，然后用AI分析
